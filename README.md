@@ -47,6 +47,8 @@ A group expense tracker that uses exact monetary arithmetic to preserve balances
 
 Each repository documents its architecture, design trade-offs and known limitations.
 
+Live demos run on AWS at [demos.imranemon.xyz](https://demos.imranemon.xyz). The server sleeps when idle, so the wake page takes about 30 seconds to bring the demos up.
+
 ---
 
 ## 🛠️ Technical stack
